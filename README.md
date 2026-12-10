@@ -5,7 +5,7 @@
 ![Power BI](https://img.shields.io/badge/Roadmap:_Power_BI-181717?style=for-the-badge&logo=powerbi&logoColor=F2C811)
 ![Prophet ML](https://img.shields.io/badge/Roadmap:_Prophet_Forecast-181717?style=for-the-badge&logo=python&logoColor=3776AB)
 
-![Dashboard Operação Alfajores](imagens/dashboard.jpeg)
+![Dashboard Operação Alfajores](imagens/dashboard-alfajordados.png)
 
 ---
 
