@@ -5,7 +5,8 @@
 ![Power BI](https://img.shields.io/badge/Roadmap:_Power_BI-181717?style=for-the-badge&logo=powerbi&logoColor=F2C811)
 ![Prophet ML](https://img.shields.io/badge/Roadmap:_Prophet_Forecast-181717?style=for-the-badge&logo=python&logoColor=3776AB)
 
-![Dashboard Operação Alfajores](imagens/dashboard-alfajordados.png)
+![Dashboard AlfajorDados](imagens/dashboard-alfajordados.png)
+_A imagem não está tão nítida, pois eu tive que tirar um print com o zoom em 50%, só assim era possível dispor toda a visualização, caso, você queira ver o dashboard antes de ler todo o repositório, clique [aqui](https://docs.google.com/spreadsheets/d/1iSCIKgS33ecdGT-E4qrMYFQ5MALuSnkdeQTlT7KowmE/). 
 
 ---
 
@@ -71,7 +72,14 @@ O painel gerencial foi dividido em duas frentes complementares de análise:
 
 ---
 
-## 5. Roadmap de Evolução (Próximas Fases)
+## Produto Final
+Conjunto de planilhas publicado no **Google Sheets**:
+
+[![Acessar o Projeto](https://img.shields.io/badge/PROJETO_ALFAJORDADOS-0EBC60?style=for-the-badge&logo=googlesheets&logoColor=FFFFFF)](https://docs.google.com/spreadsheets/d/1iSCIKgS33ecdGT-E4qrMYFQ5MALuSnkdeQTlT7KowmE/)
+
+---
+
+## 6. Roadmap de Evolução (Próximas Fases)
 
 - **Fase 1 — Engenharia de Planilhas & Regras de Negócio (Concluída):** Estruturação das 12 abas relacionais, automação de status de estoque e dashboard analítico no Google Sheets.
 - **Fase 2 — Dashboard Interativo no Power BI (Em planejamento):** Conexão direta com a base do Google Sheets para criação de painel executivo com **menu lateral interativo** (separando as visões *Comercial*, *Operacional*, *Financeira* e *Estoque*) e medidas em DAX.
