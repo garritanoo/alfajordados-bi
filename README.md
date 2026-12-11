@@ -6,7 +6,8 @@
 ![Prophet ML](https://img.shields.io/badge/Roadmap:_Prophet_Forecast-181717?style=for-the-badge&logo=python&logoColor=3776AB)
 
 ![Dashboard AlfajorDados](imagens/dashboard-alfajordados.png)
-_A imagem não está tão nítida, pois eu tive que tirar um print com o zoom em 50%, só assim era possível dispor toda a visualização, caso, você queira ver o dashboard antes de ler todo o repositório, clique [aqui](https://docs.google.com/spreadsheets/d/1iSCIKgS33ecdGT-E4qrMYFQ5MALuSnkdeQTlT7KowmE/). 
+
+<sub>Embora a imagem não esteja tão nítida, devido ao zoom de 50%, há um link no final do reposiório que te direciona para o projeto publicado no Gogle Sheets.</sub>
 
 ---
 
@@ -72,7 +73,7 @@ O painel gerencial foi dividido em duas frentes complementares de análise:
 
 ---
 
-## Produto Final
+## 5. Produto Final
 Conjunto de planilhas publicado no **Google Sheets**:
 
 [![Acessar o Projeto](https://img.shields.io/badge/PROJETO_ALFAJORDADOS-0EBC60?style=for-the-badge&logo=googlesheets&logoColor=FFFFFF)](https://docs.google.com/spreadsheets/d/1iSCIKgS33ecdGT-E4qrMYFQ5MALuSnkdeQTlT7KowmE/)
